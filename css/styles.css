@@ -1,6 +1,6 @@
-@layer normalize, fonts;
+@layer reset, fonts;
 
-@layer normalize {
+@layer reset {
 	/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
 
 	/* Document
