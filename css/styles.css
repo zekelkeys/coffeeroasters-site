@@ -1,4 +1,4 @@
-@layer reset, fonts;
+@layer reset, fonts, base, components, utilities;
 
 @layer reset {
 	/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
@@ -389,4 +389,13 @@
 		font-weight: 700;
 		src: url('../fonts/barlow-v13-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
   	}
+}
+
+@layer base {
+}
+
+@layer components {
+}
+
+@layer utilities {
 }
